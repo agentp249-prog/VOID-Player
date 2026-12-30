@@ -1,0 +1,25 @@
+Starting: Intent { cmp=com.voidplayer.music/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.voidplayer.music/.MainActivity
+TotalTime: 1830
+WaitTime: 1879
+Complete
+Total frames rendered: 30
+Janky frames: 24 (80.00%)
+Janky frames (legacy): 30 (100.00%)
+50th percentile: 48ms
+90th percentile: 73ms
+95th percentile: 85ms
+99th percentile: 85ms
+Number Missed Vsync: 7
+Number Slow UI thread: 23
+Number Slow bitmap uploads: 0
+Number Slow issue draw commands: 13
+50th gpu percentile: 10ms
+90th gpu percentile: 25ms
+95th gpu percentile: 25ms
+99th gpu percentile: 4950ms
+           Java Heap:     9052                          40864
+         Native Heap:    26252                          30068
+           TOTAL PSS:    76935            TOTAL RSS:   218884      TOTAL SWAP (KB):        0
