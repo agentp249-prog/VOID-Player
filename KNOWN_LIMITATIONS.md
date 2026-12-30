@@ -1,0 +1,10 @@
+# V6 evaluation limits
+
+- Production Firebase settings, email delivery, Google sign-in, Drive consent, account switching and two-device operation remain unverified. A matching client registration does not establish live access. See [Drive setup](DRIVE_SETUP.md).
+- Drive requires Play services and a verified matching account. Authorization can expire. Reconnect and retry. Android may defer background jobs. Wi-Fi uploads also require an unmetered connection. Large libraries can be expensive to hash and refresh. Simultaneous uploads from different devices can race. No server lock prevents that.
+- Automatic audio backup covers newly indexed track IDs after opt-in. Select existing tracks manually. Reused IDs and changed files can require explicit reselection. Disabling future selection leaves queued transfers. Check Transfers before deleting remote content.
+- Drive snapshots are manual. Merge adds to lists and likes, deduplicates listening events and applies the newest saved settings. A deletion or reordering on another device does not automatically replace local choices. External artwork, custom covers, smart rules, local paths, queue state and lyrics do not migrate with snapshots. Embedded art stays inside original audio. Firestore backup is now settings only.
+- A shared Android profile has a shared local library, preferences and history even after logout. Use separate Android profiles for local privacy. Disconnect hides cloud entries and retains local files. Remove offline copies before remote deletion to avoid stranded downloads. Deletion can partially succeed if the network fails. Verify in Drive.
+- Audio effects and codec support depend on the device and output route. Crossfade and virtualizer are not guaranteed. No simulated effects. The guide adapts to missing tracks and requires an active track for live player gestures.
+- No claim of 60 FPS, battery savings or public release readiness. The supplied local signing identity is intended for compatible evaluation updates. Protect production signing keys separately.
+

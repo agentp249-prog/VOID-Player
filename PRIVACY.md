@@ -1,0 +1,17 @@
+# VØID PLAYER 6 privacy
+
+The local player reads permitted audio using Android media access or chosen folders. Playback needs no account. Playlists, preferences, listening activity, optional profile name and selected photo reference stay in app storage. The profile and library are device-wide. Privacy settings let you turn off recording, clear history or export a local backup. Exports can include sensitive filenames, paths and preferences. Keep them private. There is no analytics SDK configured.
+
+When you enable optional lyrics lookup or search manually, LRCLIB receives track metadata or query text and a client identifier. No recording is uploaded. Save only lyrics you may retain. App-private lyrics survive cache cleanup. Uninstalling or clearing data can remove them. The storage manager handles authorized backup and deletion. External copies remain under your control.
+
+## Accounts and data controls
+
+The account build initializes Firebase. Google or email sign-in uses provider SDKs. The app does not store plaintext passwords. Firestore backup sends selected preferences to an owner-specific document on request. Upload replaces older snapshots including legacy playlist references. Account deletion attempts to remove that document before the Firebase account. It does not delete Google Drive files. Remove those first if desired.
+
+Drive authorization is separate. VØID requests drive.file for app-created files. It checks the verified email against the selected account. Original recordings including embedded tags and pictures, track metadata and content digests go to VOID Music when you confirm an upload. Future library additions can be automatically included only after separate opt-in. A later library scan can discover older files. Turning this off leaves existing jobs queued. Cancel them under Transfers. Optional periodic catalog refresh reads metadata. Streaming uses authenticated media requests. These operations can consume bandwidth and storage.
+
+Save snapshot sends playlist names, likes and listening events for matched music plus selected playback and theme preferences. Merge latest adds items, skips duplicate events and applies snapshot settings. Review local data before saving on a shared device. Local listening data, playlists and imported settings remain on the device across account changes. Catalogs, transfer records and offline audio are scoped by account. Resumable session URLs use Android Keystore protection. Downloads are app-private without additional audio encryption.
+
+Removing a playlist item, hiding a cloud track and removing a download leave the Drive original intact. Delete from Drive and Delete managed cloud data permanently remove the selected private managed files after confirmation. Shared or unrecognized files, external copies and empty folders can remain. Review Drive separately. Disconnect stops jobs and hides the catalog. To revoke access use [Google Account connections](https://myaccount.google.com/connections). Clearing app storage or uninstalling may erase local data, lyrics and downloads while remote files persist. Back up irreplaceable data first.
+
+Use Google data only for the requested player features. Review [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including Limited Use, before distributing. This document requires a publisher contact and deployment-specific review before publication.
