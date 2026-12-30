@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center_vertical" android:background="#F0080808" android:padding="8dp">
+<TextView android:id="@+id/song" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:textColor="#ffffff" android:text="@string/control_0" android:maxLines="2"/>
+<TextView android:id="@+id/previous" android:layout_height="48dp" android:layout_width="48dp" android:textColor="#ffffff" android:gravity="center" android:textSize="20sp" android:text="@string/control_4" android:contentDescription="@string/control_1"/>
+<TextView android:id="@+id/toggle" android:layout_height="48dp" android:layout_width="48dp" android:textColor="#ffffff" android:gravity="center" android:textSize="20sp" android:text="@string/control_5" android:contentDescription="@string/control_2"/>
+<TextView android:id="@+id/next" android:layout_height="48dp" android:layout_width="48dp" android:textColor="#ffffff" android:gravity="center" android:textSize="20sp" android:text="@string/control_6" android:contentDescription="@string/control_3"/>
+</LinearLayout>
+

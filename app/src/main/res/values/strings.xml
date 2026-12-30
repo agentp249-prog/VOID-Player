@@ -1,0 +1,9 @@
+<resources>
+<string name="control_0">VØID PLAYER</string>
+<string name="control_1">Previous</string>
+<string name="control_2">Play or pause</string>
+<string name="control_3">Next</string>
+<string name="control_4">|◀</string>
+<string name="control_5">▶</string>
+<string name="control_6">▶|</string>
+</resources>

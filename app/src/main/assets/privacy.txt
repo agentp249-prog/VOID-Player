@@ -1,0 +1,19 @@
+VØID Player • Privacy policy
+
+Local playback
+VØID reads the music you allow through Android audio access or selected folders. Tracks, settings, playlists, local profile, search history, lyrics and listening activity are kept in app storage. Anyone using the same Android profile can see local data after you sign out. Use the controls below to turn off listening history, clear it or export a copy. Exports can contain personal details and file paths. Protect your copies.
+
+Optional online lyrics
+When you use online search or enable automatic retrieval, LRCLIB receives search text or track information such as title, artist, album and duration, plus a client identifier and any contact you configure. Audio is not sent for lyrics lookup. You can manage saved lyrics in Lyrics storage.
+
+Accounts and settings
+The account build initializes Google Firebase services. Signing in uses Firebase Authentication with Google or email. Providers process account identifiers, profile information, authentication and device or network details. A Google profile image may load from Google. VØID does not store your password in plain text. A manual settings backup stores selected preferences in your private Firestore document.
+
+Google Drive
+If you separately authorize Drive, VØID uses drive.file access to manage its files for your personal music library. Uploads include original audio, embedded tags and images, metadata and file hashes. Future additions can upload after separate opt-in. Turn this off in VØID Cloud under Privacy and cancel pending transfers under Transfers. Saving a Drive snapshot sends playlist names, matching likes, listening history and selected settings. Downloads, transfer status and catalogs are stored locally by account. Disconnect hides this library and stops transfers. Revoke the grant in your Google Account connections.
+
+Retention and deletion
+Local data persists until removed, app data is cleared or the app is uninstalled. Original music and exported copies can remain. Cloud files remain until deleted. Before deleting your account, remove offline downloads and use VØID Cloud → Privacy → Delete managed cloud data if you want to erase managed music and snapshots. Review any shared or external copies in Drive. Use Settings → Account → Delete account to delete the Firestore settings snapshot and Firebase account. You may need to sign in again. Uninstalling alone does not delete online data.
+
+Support
+Use About VØID → Report a bug for general issues. Do not post account credentials, personal information or private files in public issues.
